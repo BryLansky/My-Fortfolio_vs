@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lansky's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Dark mode toggle -->
+    <button id="theme-toggle">🌙 Dark Mode</button>
+
+    <!-- Header -->
+    <header>
+      <img id="avatar" src="photo.jpg" alt="Lansky" />
+      <h1>Bryllce Lansky</h1>
+      <p id="typing-text"></p>
+    </header>
+
+    <!-- Nav -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hi! I'm Lansky. I'm learning how to build websites and this is my first one. I enjoy creating things and I'm just getting started!</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+     <section id="skills">
+  <h2>Skills</h2>
+  <ul class="skills-list">
+    <li onclick="showPopup('HTML', 'HTML stands for HyperText Markup Language. It is the backbone of every website — it defines the structure and content of a page.')">HTML</li>
+    <li onclick="showPopup('CSS', 'CSS stands for Cascading Style Sheets. It controls how your website looks — colors, fonts, layout, animations and more.')">CSS</li>
+    <li onclick="showPopup('VS Code', 'VS Code is a free, powerful code editor made by Microsoft. It helps you write code faster with features like syntax highlighting and extensions.')">VS Code</li>
+  </ul>
+
+  <div class="progress-section">
+    <div class="progress-item">
+      <div class="progress-label"><span>HTML</span><span>40%</span></div>
+      <div class="progress-bar"><div class="progress-fill" data-width="40"></div></div>
+    </div>
+    <div class="progress-item">
+      <div class="progress-label"><span>CSS</span><span>35%</span></div>
+      <div class="progress-bar"><div class="progress-fill" data-width="35"></div></div>
+    </div>
+    <div class="progress-item">
+      <div class="progress-label"><span>VS Code</span><span>30%</span></div>
+      <div class="progress-bar"><div class="progress-fill" data-width="30"></div></div>
+    </div>
+  </div>
+</section>
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Personal Portfolio</h3>
+      <p>My first ever website! Built using HTML, CSS and JavaScript from scratch.</p>
+      <span class="project-tag">HTML</span>
+      <span class="project-tag">CSS</span>
+      <span class="project-tag">JS</span>
+    </div>
+    <div class="project-card">
+      <h3>Project Two</h3>
+      <p>Coming soon — I'm just getting started and there's more on the way!</p>
+      <span class="project-tag">Coming Soon</span>
+    </div>
+  </div>
+</section>
+
+    <!-- Popup -->
+    <div id="popup-overlay" onclick="closePopup()">
+      <div id="popup-box">
+        <h3 id="popup-title"></h3>
+        <p id="popup-desc"></p>
+        <button onclick="closePopup()">Close</button>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to get in touch? <br>Email me at: <a href="mailto:bryllcebon@gmail.com">bryllcebon@gmail.com</a></p>
+      <p>Or find me on: <a href="https://www.linkedin.com/in/bryllce-bon-bba567349/">LinkedIn</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Lansky. Built with HTML & CSS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
